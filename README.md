@@ -208,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/Sujithashree/leetcode-solutions/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/Sujithashree/leetcode-solutions/tree/master/0135-candy) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sujithashree/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0174-dungeon-game](https://github.com/Sujithashree/leetcode-solutions/tree/master/0174-dungeon-game) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Sujithashree/leetcode-solutions/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
@@ -581,6 +582,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/Sujithashree/leetcode-solutions/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/Sujithashree/leetcode-solutions/tree/master/0135-candy) |
 | [0402-remove-k-digits](https://github.com/Sujithashree/leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0670-maximum-swap](https://github.com/Sujithashree/leetcode-solutions/tree/master/0670-maximum-swap) |
 | [0846-hand-of-straights](https://github.com/Sujithashree/leetcode-solutions/tree/master/0846-hand-of-straights) |
